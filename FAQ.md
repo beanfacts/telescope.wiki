@@ -24,3 +24,9 @@ Here are some of the most frequently asked questions.
 5. **Q:** Can Telescope run on my windows machine?  
    **A:** No! Windows sucks. Currently it is not possible to run on a windows device due to how our display capture is implemented, however we do plan to 
       support windows in the future.  
+6. **Q:** How much bandwidth do I actually need?  
+   **A:** Telescope stream resolution is determined by your monitor resolution and refresh rate of your X display.
+          By default, it streams at 24bpp without any chroma subsampling - For a 1080p/60Hz video stream, you will require approximately 3.1 Gbps of 
+          available network throughput.  
+          To calculate your bandwidth requirement, the formula is:  
+          `BW (Mbps) = <width> * <height> * <bit depth> * <framerate> / 1048576`.
