@@ -1,4 +1,7 @@
-# RDMA capable NICs
+# System Requirements
+
+Telescope requires NICs that are capable of RDMA transfers. Below is a non-exhaustive list of NICs that support RDMA, whether in software or hardware.  
+**Please note that RoCE/iWARP support must match on both ends!**
 
 |     | NIC Series                                |  RoCE v1 | RoCE v2 | iWARP | Details                                       | Tested |
 | --- | ----------------------------------------- | -------- | ------- | ----- | --------------------------------------------- | ------ |
@@ -16,4 +19,3 @@
 🟡 Software only  
 🟢 Hardware support
 
-This chart is meant to be a reference. If your card is not listed here that does not mean we do not support it.
